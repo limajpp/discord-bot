@@ -1,18 +1,15 @@
 defmodule SecretBot do
-  @moduledoc """
-  Documentation for `SecretBot`.
-  """
+  use Nostrum.Consumer
 
-  @doc """
-  Hello world.
+  alias Nostrum.Api
 
-  ## Examples
+  def handle_event({:MESSAGE_CREATE, msg, _ws_state}) do
+    case msg.content do
+      "!ping" ->
+        Api.Message.create(msg.channel_id, "Pong!")
 
-      iex> SecretBot.hello()
-      :world
-
-  """
-  def hello do
-    :world
+      _ ->
+        :ignore
+    end
   end
 end
