@@ -22,6 +22,4 @@ secretbot-*.tar
 # Temporary files, for example, from tests.
 /tmp/
 
-/config/dev.exs
-
-/config/test.exs
+.env
