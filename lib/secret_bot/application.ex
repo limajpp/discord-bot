@@ -10,6 +10,7 @@ defmodule SecretBot.Application do
     children = [
       # Starts a worker by calling: SecretBot.Worker.start_link(arg)
       # {SecretBot.Worker, arg}
+      SecretBot
     ]
 
     # See https://hexdocs.pm/elixir/Supervisor.html
