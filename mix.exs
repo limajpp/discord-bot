@@ -25,7 +25,9 @@ defmodule SecretBot.MixProject do
       # {:dep_from_hexpm, "~> 0.3.0"},
       # {:dep_from_git, git: "https://github.com/elixir-lang/my_dep.git", tag: "0.1.0"}
       {:nostrum, "~> 0.10.4"},
-      {:dotenvy, "~> 1.1"}
+      {:dotenvy, "~> 1.1"},
+      {:req, "~> 0.4.0"},
+      {:jason, "~> 1.4"}
     ]
   end
 end

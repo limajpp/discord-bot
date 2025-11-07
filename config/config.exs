@@ -1,4 +1,5 @@
 import Config
 
 config :nostrum,
-  gateway_intents: :all
+  gateway_intents: :all,
+  ffmpeg: false
